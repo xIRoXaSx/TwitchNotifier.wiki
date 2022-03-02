@@ -2,12 +2,9 @@
 ## 🔗 Placeholders
 Most placeholders are parsed object oriented. All of them can either be found at the documentation of TwitchLib or down below.  
 Each placeholder needs to be surrounded with `%` and can be used everwhere in embeds.  
+
 **User** specific placeholders are available under `%Channel.User%` or `%Clip.Creator%` (eg.: URL of the channel / user = `%Channel.User.Url%` / `%Clip.Creator.Url%`)  
 **Stream** specific placeholders are available under `%Stream%` (eg.: Title of the stream = `%Stream.Title%`)
-
-
-[**User**](https://swiftyspiffy.com/TwitchLib/Api/class_twitch_lib_1_1_api_1_1_v5_1_1_models_1_1_channels_1_1_channel.html) specific placeholders  
-[**Stream**](https://swiftyspiffy.com/TwitchLib/Api/class_twitch_lib_1_1_api_1_1_helix_1_1_models_1_1_streams_1_1_stream.html) specific placeholders  
 
 ***
 <br/>
@@ -32,6 +29,7 @@ Placeholder|Type|Description
 ||
 `%Channel.Name%` | String | The name of the channel
 `%Channel.Description%` | String | The description of the channel
+`%Channel.Url%` | String | The URL to the channel.
 `%Channel.User.BroadcasterType%` | String | The type of the streamer (partner, affiliate, empty)
 `%Channel.User.Id%` | String | The ID of the user
 `%Channel.User.CreatedAt%` | DateTime | The time when the channel has been created
@@ -40,6 +38,7 @@ Placeholder|Type|Description
 `%Channel.User.OfflineImageUrl%` | String | The URL of the users offline image
 `%Channel.User.ViewCount%` | Long | The amount of views the channel has
 ||
+`%Clip.CreatorChannelUrl%` | String | The URL to the clip creators channel.
 `%Clip.Creator.Name%` | String | The name of the clip creators channel
 `%Clip.Creator.Description%` | String | The description of the clip creators channel
 `%Clip.Creator.BroadcasterType%` | String | The type of the of the clip creators channel (partner, affiliate, empty)
