@@ -10,13 +10,18 @@ Sounds too good to be true? Try it out and see! 😊
 ***
 <br/>
 
+### Implemented events
+You can find all implemented events in the [event node](configuration#event-nodes) section of the [configuration](./configuration) guide.
+***
+<br/>
+
 ### 📃 Configuration
-For a detailed configuration please check out the [Configuration](https://github.com/xIRoXaSx/TwitchNotifier/wiki/Configuration) guide.
+For a detailed configuration please check out the [configuration](./configuration) guide.
 ***
 <br/>
 
 ### 🔗 Placeholders
-To view all available placeholders please check out the [Placeholders](./placeholders) guide.
+To view all available placeholders please check out the [placeholders](./placeholders) guide.
 ***
 <br/>
 
